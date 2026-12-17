@@ -52,6 +52,7 @@
             <td style="padding:20px;width:100%;vertical-align:middle">
               <heading>News</heading>
               <p style="line-height: 1.8;">
+                <strong>[12/2026]</strong> LongCoref-AV is accepted by ICLR 2027! Two co-authored papers, UniGenStereo and Track2View, are also accepted by ICLR 2027. <br>
                 <strong>[09/2026]</strong> ActWorld is accepted by NeurIPS 2026! <br>
                 <strong>[06/2026]</strong> UniDrive-WM is accepted by ECCV 2026! <br>
                 <strong>[05/2026]</strong> Start research internship at Adobe (San Jose). <br>
@@ -137,8 +138,8 @@
                 which incorporates a textual encoding branch but only requires image input.</p>
             </td>
           </tr>  -->
-          
-          
+
+
           <tr onmouseout="actworld_stop()" onmouseover="actworld_start()">
             <td style="padding:20px;width:25%;vertical-align:middle">
               <div class="one">
@@ -180,7 +181,8 @@
               <strong><font color="red">Advances in Neural Information Processing Systems (NeurIPS 2026)</font></strong>
               <br>
               <a href="https://arxiv.org/abs/2606.17730">arXiv</a> /
-              <a href="https://interactwm.github.io/ActWorld/">Project Page</a>
+              <a href="https://interactwm.github.io/ActWorld/">Project Page</a> /
+              <a href="https://github.com/Steven-Xiong/ActWorld">Code</a>
               <p></p>
               <p>
                 Proposed ActWorld, an interactive world model that extends navigation-centric generators with mid-rollout object interaction via a hierarchical action-aware memory design that preserves causally critical interaction frames beyond the recency-based eviction horizon.
@@ -224,11 +226,58 @@
               <br>
               <strong><font color="red">European Conference on Computer Vision (ECCV) 2026</font></strong>
               <br>
-              <a href="https://arxiv.org/abs/2601.04453">arXiv</a>
+              <a href="https://arxiv.org/abs/2601.04453">arXiv</a> /
+              <a href="https://unidrive-wm.github.io/UniDrive-WM/">Project Page</a>
               <p></p>
               <p>
                 Developed a world-model-based framework that unifies trajectory planning and autoregressive future image generation, enhanced with Chain-of-Thought reasoning within a single vision-language model (VLM). 
                 Enabled visual thinking, leading to more accurate and robust decision-making, and demonstrated significant gains on vision-language planning(VLP) benchmarks.
+              </p>
+            </td>
+          </tr>
+
+
+          <tr onmouseout="longcoref_stop()" onmouseover="longcoref_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='longcoref_image'>
+                  <img src='images/longcoref-av.png' width="160"></div>
+                <img src='images/longcoref-av.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function longcoref_start() {
+                  document.getElementById('longcoref_image').style.opacity = "1";
+                }
+
+                function longcoref_stop() {
+                  document.getElementById('longcoref_image').style.opacity = "0";
+                }
+                longcoref_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://openreview.net/forum?id=t2eMWcoqTO">
+                <papertitle>LongCoref-AV: Benchmarking Audio-Visual Identity Coreference in Long-Form Video</papertitle>
+              </a>
+              <br>
+              <strong>Zhexiao Xiong</strong>,
+              <a href="https://scholar.google.com/citations?user=BMPobCoAAAAJ&hl=en">Huijuan Huang</a>,
+              <a href="https://scholar.google.com/citations?user=PE8HAfUAAAAJ&hl=en">Philip Anastassiou</a>,
+              <a href="https://jornywan.github.io/">Cheng Wan</a>,
+              <a href="https://jshi31.github.io/jingshi">Jing Shi</a>,
+              <a href="https://scholar.google.com/citations?user=kJ9Abf8AAAAJ&hl=en">Manuel Brack</a>,
+              <a href="https://yuheng-li.github.io/">Yuheng Li</a>,
+              <a href="https://scholar.google.com/citations?user=Zf53hpMAAAAJ&hl=en">Ajinkya Kale</a>,
+              <a href="https://jacobsn.github.io/">Nathan Jacobs</a>
+              <br>
+              <strong><font color="red">International Conference on Learning Representations (ICLR 2027)</font></strong>
+              <br>
+              <a href="https://openreview.net/forum?id=t2eMWcoqTO">OpenReview</a>
+              <!-- TODO: add arXiv / project page / code links when available -->
+              <p></p>
+              <p>
+                Introduced LongCoref-AV, a benchmark of 572 human-verified multiple-choice questions over 450 long-form videos that tests whether multimodal LLMs can tell which faces, voices and actions minutes apart belong to the same person.
+                Each question identifies a person only through a visible or audible cue and is labeled by the identity link it needs (voice–voice, face–face or face–voice). Across 17 systems, frontier models reach 80–86% and the strongest open models 69–72%; voice-dependent questions are the hardest for every model, which shows that tracking identity over time remains a key weakness of multimodal LLMs.
               </p>
             </td>
           </tr>
